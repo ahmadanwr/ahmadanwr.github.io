@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery Store Website | Ahmed Anwr</title>
+    <!-- Modern, readable sans-serif font: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .project-header {
+            padding-top: 150px;
+            text-align: center;
+            padding-bottom: 50px;
+        }
+
+        .project-details-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+            margin-top: 2rem;
+        }
+
+        .project-images img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: var(--card-shadow);
+            border: 1px solid var(--border-color);
+            margin-bottom: 2rem;
+            transition: var(--transition);
+        }
+
+        .project-images img:hover {
+            transform: scale(1.02);
+            border-color: var(--accent-color);
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 600;
+            color: var(--accent-color);
+            margin-bottom: 2rem;
+            transition: var(--transition);
+        }
+
+        .back-link:hover {
+            gap: 0.8rem;
+            color: var(--accent-hover);
+        }
+
+        @media (min-width: 992px) {
+            .project-details-grid {
+                grid-template-columns: 1.2fr 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="logo">Ahmed.</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Back to Home</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+            <svg id="sun-icon" class="icon hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z">
+                </path>
+            </svg>
+            <svg id="moon-icon" class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+            </svg>
+        </button>
+    </header>
+
+    <main>
+        <section class="section project-header">
+            <div style="max-width: 1000px; margin: 0 auto; text-align: left;">
+                <a href="index.html#projects" class="back-link">&larr; Back to Projects</a>
+                <h1 class="name" style="font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 1rem;">Grocery Store Website
+                </h1>
+                <p class="project-tech" style="font-size: 1rem; margin-bottom: 2rem;">HTML5 • Web Design • Frontend
+                    Development</p>
+                <p class="intro" style="font-size: 1.1rem; color: var(--text-secondary); max-width: 800px;">
+                    A static, pure HTML5 multi-page website serving as a digital storefront for a local grocery
+                    business. The project demonstrates strong structural markup, clean semantic division, and accessible
+                    design principles.
+                </p>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top: 0;">
+            <div class="project-details-grid">
+
+                <!-- Left Column: Visuals -->
+                <div class="project-images">
+                    <img src="supermarket_home.png" alt="Grocery Store Website Homepage layout">
+                </div>
+
+                <!-- Right Column: Details & Insights -->
+                <div class="project-info">
+                    <h2 style="font-size: 2rem; margin-bottom: 1.5rem;">Project Highlights</h2>
+
+                    <div
+                        style="margin-bottom: 2.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1.5rem;">
+                        <h4 style="color: var(--text-primary); margin-bottom: 0.5rem; font-size: 1.2rem;">Semantic HTML
+                            Structure</h4>
+                        <p style="color: var(--text-secondary); line-height: 1.7;">Built entirely using modern,
+                            accessible HTML5 elements to ensure clarity and maintainability. The navigation, hero
+                            sections, and product grids are strictly organized without relying heavily on frameworks.
+                        </p>
+                    </div>
+
+                    <div
+                        style="margin-bottom: 2.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1.5rem;">
+                        <h4 style="color: var(--text-primary); margin-bottom: 0.5rem; font-size: 1.2rem;">Clean Product
+                            Showcase</h4>
+                        <p style="color: var(--text-secondary); line-height: 1.7;">Focuses on delivering a fast, direct
+                            user experience. Products are organized into distinct horizontal categories, allowing for
+                            quick scanning of available inventory such as vegetables, fruits, and dairy.</p>
+                    </div>
+
+                    <div
+                        style="margin-bottom: 2.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1.5rem;">
+                        <h4 style="color: var(--text-primary); margin-bottom: 0.5rem; font-size: 1.2rem;">Multi-page
+                            Architecture</h4>
+                        <p style="color: var(--text-secondary); line-height: 1.7;">Features a complete user journey with
+                            separate interconnected HTML pages for Home, Products, About, and Contact sections to
+                            simulate a robust real-world online storefront.</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Ahmed Anwr. Designed & Built with precision.</p>
+            <a href="#" class="back-to-top" aria-label="Back to top"
+                onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7" />
+                </svg>
+            </a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

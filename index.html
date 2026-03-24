@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed Anwr | Data Analyst Portfolio</title>
+    <!-- Modern, readable sans-serif font: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="logo">Ahmed.</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div style="display: flex; align-items: center; gap: 1rem;">
+            <a href="Ahmed_Anwr_CV.pdf" download class="btn btn-primary"
+                style="padding: 0.5rem 1rem; font-size: 0.9rem;">
+                <!-- Download Icon -->
+                <svg style="width: 16px; height: 16px; margin-right: 6px;" fill="none" stroke="currentColor"
+                    viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-3 3m0 0l-3-3m3 3V4"></path>
+                </svg>
+                Download CV
+            </a>
+            <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                <svg id="sun-icon" class="icon hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z">
+                    </path>
+                </svg>
+                <svg id="moon-icon" class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z">
+                    </path>
+                </svg>
+            </button>
+        </div>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section animate-on-scroll">
+            <div class="hero-content">
+                <p class="greeting">Hello, I'm</p>
+                <h1 class="name">Ahmed Anwr</h1>
+                <h2 class="title">Data Analyst</h2>
+                <p class="intro">
+                    Passionate Data Analyst with a solid foundation in Information Technology and Artificial
+                    Intelligence. Dedicated to transforming complex data into clear, actionable insights and solving
+                    real-world problems.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+
+            <!-- Abstract background shape elements -->
+            <div class="hero-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about section animate-on-scroll">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        As an ongoing student of Information Technology & Artificial Intelligence at Misr University for
+                        Science and Technology, I combine academic rigor with practical enthusiasm.
+                    </p>
+                    <p>
+                        My philosophy centers on leveraging data to drive meaningful impact. Thanks to intensive
+                        training from the Digital Pioneers Initiative (DEPI) in Data Analysis, I am equipped with
+                        fundamental skills in Python, SQL, and C++ to build robust solutions and identify critical
+                        trends within complex datasets.
+                    </p>
+                    <p>
+                        I strive to continuously strengthen my technical expertise while deeply valuing teamwork,
+                        critical thinking, and decisive problem-solving to ensure successful project outcomes.
+                    </p>
+
+                    <div class="career-objective">
+                        <strong>Career Objective:</strong>
+                        Seeking a challenging internship in Information Technology to apply my analytical abilities,
+                        strengthen my technical skillset, and make immediate contributions to real-world impactful
+                        projects.
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="profile.jpg" alt="Ahmed Anwr" class="profile-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section animate-on-scroll">
+            <h2 class="section-title">Core Competencies</h2>
+            <div class="skills-grid">
+                <!-- Programming Card -->
+                <div class="skill-category card">
+                    <div class="card-icon">💻</div>
+                    <h3>Programming & Scripting</h3>
+                    <ul class="skill-list">
+                        <li>Python (NumPy, Basic Libraries)</li>
+                        <li>C++ (OOP, Algorithms)</li>
+                        <li>SQL (SELECT, WHERE, GROUP BY)</li>
+                    </ul>
+                </div>
+
+                <!-- Data & Tools Card -->
+                <div class="skill-category card">
+                    <div class="card-icon">📊</div>
+                    <h3>Data Analysis & Tools</h3>
+                    <ul class="skill-list">
+                        <li>Tableau</li>
+                        <li>SQL Databases</li>
+                        <li>Data Manipulation</li>
+                    </ul>
+                </div>
+
+                <!-- Web Development Card -->
+                <div class="skill-category card">
+                    <div class="card-icon">🌐</div>
+                    <h3>Development Software</h3>
+                    <ul class="skill-list">
+                        <li>HTML5</li>
+                        <li>Visual Studio Code</li>
+                        <li>Microsoft Office Suite</li>
+                    </ul>
+                </div>
+
+                <!-- Soft Skills Card -->
+                <div class="skill-category card">
+                    <div class="card-icon">🧠</div>
+                    <h3>Soft Skills</h3>
+                    <ul class="skill-list">
+                        <li>Critical Thinking</li>
+                        <li>Problem Solving</li>
+                        <li>Time Management</li>
+                        <li>Teamwork</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section animate-on-scroll">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <div class="project-card card">
+                    <img src="supermarket_home.png" alt="Grocery Store Website"
+                        style="width: 100%; border-radius: 8px; margin-bottom: 1rem; border: 1px solid var(--border-color); object-fit: cover; aspect-ratio: 16/9;">
+                    <div class="project-content">
+                        <h3>Grocery Store Website</h3>
+                        <p class="project-tech">HTML5 • Web Design</p>
+                        <p class="project-desc">
+                            Designed and developed a simple, clean, and static multi-page website for a grocery store.
+                            Showcases products and structural store information using pure semantic HTML.
+                        </p>
+                        <a href="project-supermarket.html" class="project-link">View Details &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card card">
+                    <img src="ecommerce_dashboard.png" alt="E-Commerce Dashboard"
+                        style="width: 100%; border-radius: 8px; margin-bottom: 1rem; border: 1px solid var(--border-color); object-fit: cover; aspect-ratio: 16/9;">
+                    <div class="project-content">
+                        <h3>E-Commerce Sales & Profit Dashboard</h3>
+                        <p class="project-tech">Data Analysis • Dashboarding</p>
+                        <p class="project-desc">
+                            Analyzed retail sales data to uncover critical business insights. Discovered that offering
+                            discounts greater than 20% directly resulted in profit loss. Recommended setting maximum
+                            discount thresholds and applying promotions strictly to top-performing sub-categories.
+                        </p>
+                        <a href="project-ecommerce.html" class="project-link">View Details &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card card">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800&h=450"
+                        alt="Data Analysis Project"
+                        style="width: 100%; border-radius: 8px; margin-bottom: 1rem; border: 1px solid var(--border-color); object-fit: cover; aspect-ratio: 16/9;">
+                    <div class="project-content">
+                        <h3>Customer Churn Prediction Analysis</h3>
+                        <p class="project-tech">Python • Pandas • Logical Flow</p>
+                        <p class="project-desc">
+                            Conducted an end-to-end exploratory data analysis on a synthesized telecom dataset to
+                            uncover factors driving customer attrition. Utilized Python and its core libraries for data
+                            cleaning, grouping, and extracting predictive trends.
+                        </p>
+                        <a href="https://github.com/#" target="_blank" class="project-link">View Details &rarr;</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience section animate-on-scroll">
+            <h2 class="section-title">Education & Experience</h2>
+            <div class="timeline">
+
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <h3>Data Analysis Trainee</h3>
+                        <h4>Digital Pioneers Initiative (DEPI) - Wave 4</h4>
+                        <span class="timeline-date">12/2025 – 03/2026</span>
+                        <ul>
+                            <li>Undergoing practical, intensive training in data analysis methodologies.</li>
+                            <li>Building foundational competence in data extraction and predictive modeling.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <h3>B.Sc. Information Technology & AI</h3>
+                        <h4>Misr University for Science and Technology (MUST)</h4>
+                        <span class="timeline-date">2024 – 2028 (Ongoing)</span>
+                        <ul>
+                            <li>Studying core Artificial Intelligence concepts and modern software engineering.</li>
+                            <li>Developing robust problem-solving, algorithms, and logical flow skills.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content card">
+                        <h3>Introduction to Python Certification</h3>
+                        <h4>DataCamp</h4>
+                        <span class="timeline-date">Completed</span>
+                        <ul>
+                            <li>Mastered Python syntax, fundamental data types, and crucial standard libraries.</li>
+                        </ul>
+                        <div style="margin-top: 1.5rem;">
+                            <img src="datacamp.jpeg" alt="DataCamp Python Certification"
+                                style="max-width: 100%; border-radius: 8px; border: 1px solid var(--border-color); box-shadow: var(--card-shadow);">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section animate-on-scroll">
+            <h2 class="section-title">Professional Services</h2>
+            <div class="services-grid">
+
+                <!-- Service 1 -->
+                <div class="service-card card">
+                    <div class="service-icon">📊</div>
+                    <h3>Data Analysis & Visualization</h3>
+                    <p>
+                        Transforming complex, raw datasets into intuitive and actionable insights using powerful visual
+                        tools like Tableau to facilitate data-driven decision-making.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card card">
+                    <div class="service-icon">🗄️</div>
+                    <h3>Database Management</h3>
+                    <p>
+                        Structuring and managing dynamic databases utilizing capable SQL queries to seamlessly extract,
+                        group, and organize critical business intelligence.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card card">
+                    <div class="service-icon">⚙️</div>
+                    <h3>Scripting & Automation</h3>
+                    <p>
+                        Writing optimized scripts in Python and C++ to automate repetitive analytical tasks, enhance
+                        control flows, and implement reliable algorithmic solutions.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section animate-on-scroll">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Let's Collaborate</h3>
+                    <p>I am actively exploring internship opportunities to apply my analytical prowess. Feel free to
+                        reach out using the form or connect via standard channels.</p>
+
+                    <ul class="contact-list">
+                        <li>
+                            <svg class="contact-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                </path>
+                            </svg>
+                            <a href="mailto:ahmadanwr001@gmail.com">ahmadanwr001@gmail.com</a>
+                        </li>
+                        <li>
+                            <svg class="contact-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                                </path>
+                            </svg>
+                            <a href="tel:+2001091463191">01091463191</a>
+                        </li>
+                        <li>
+                            <svg class="contact-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                                </path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                            <span>6th of October, Egypt</span>
+                        </li>
+                    </ul>
+
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/ahmedanwrr" target="_blank" aria-label="LinkedIn"
+                            class="social-icon">
+                            <!-- LinkedIn SVG -->
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                            </svg>
+                        </a>
+                        <a href="https://github.com/#" target="_blank" aria-label="GitHub" class="social-icon">
+                            <!-- GitHub SVG -->
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                        </a>
+                        <a href="https://facebook.com/#" target="_blank" aria-label="Facebook" class="social-icon">
+                            <!-- Facebook SVG -->
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                            </svg>
+                        </a>
+                        <a href="https://youtube.com/#" target="_blank" aria-label="YouTube" class="social-icon">
+                            <!-- YouTube SVG -->
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M21.582 6.186c-.23-.86-.908-1.538-1.768-1.768C18.254 4 12 4 12 4s-6.254 0-7.814.418c-.86.23-1.538.908-1.768 1.768C2 7.746 2 12 2 12s0 4.254.418 5.814c.23.86.908 1.538 1.768 1.768 1.56.418 7.814.418 7.814.418s6.254 0 7.814-.418c.86-.23 1.538-.908 1.768-1.768C22 16.254 22 12 22 12s0-4.254-.418-5.814zM9.996 15.005l.005-6 5.207 3.005-5.212 2.995z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Form submitted! (Frontend Only)');">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" placeholder="Message Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Your Message Here" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Ahmed Anwr. Designed & Built with precision.</p>
+            <a href="#hero" class="back-to-top" aria-label="Back to top">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7" />
+                </svg>
+            </a>
+        </div>
+    </footer>
+
+    <!-- JavaScript Execution -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

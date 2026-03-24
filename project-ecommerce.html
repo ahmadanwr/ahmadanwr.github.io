@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Dashboard | Ahmed Anwr</title>
+    <!-- Modern, readable sans-serif font: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .project-header {
+            padding-top: 150px;
+            text-align: center;
+            padding-bottom: 50px;
+        }
+
+        .project-details-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+            margin-top: 2rem;
+        }
+
+        .project-images img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: var(--card-shadow);
+            border: 1px solid var(--border-color);
+            margin-bottom: 2rem;
+            transition: var(--transition);
+        }
+
+        .project-images img:hover {
+            transform: scale(1.02);
+            border-color: var(--accent-color);
+        }
+
+        .insight-card {
+            background-color: var(--bg-alt);
+            border-left: 4px solid var(--accent-color);
+            padding: 1.5rem;
+            border-radius: 0 12px 12px 0;
+            margin-bottom: 1.5rem;
+        }
+
+        .insight-card h4 {
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .insight-card p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 600;
+            color: var(--accent-color);
+            margin-bottom: 2rem;
+            transition: var(--transition);
+        }
+
+        .back-link:hover {
+            gap: 0.8rem;
+            color: var(--accent-hover);
+        }
+
+        @media (min-width: 992px) {
+            .project-details-grid {
+                grid-template-columns: 1.2fr 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="logo">Ahmed.</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Back to Home</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+            <svg id="sun-icon" class="icon hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z">
+                </path>
+            </svg>
+            <svg id="moon-icon" class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+            </svg>
+        </button>
+    </header>
+
+    <main>
+        <section class="section project-header">
+            <div style="max-width: 1000px; margin: 0 auto; text-align: left;">
+                <a href="index.html#projects" class="back-link">&larr; Back to Projects</a>
+                <h1 class="name" style="font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 1rem;">E-Commerce Sales &
+                    Profit Dashboard</h1>
+                <p class="project-tech" style="font-size: 1rem; margin-bottom: 2rem;">Data Analysis • Dashboarding •
+                    Business Intelligence</p>
+                <p class="intro" style="font-size: 1.1rem; color: var(--text-secondary); max-width: 800px;">
+                    A comprehensive analysis of retail sales data to uncover critical business insights regarding
+                    product performance, segment behavior, and the direct impact of discount strategies on overall
+                    profitability.
+                </p>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top: 0;">
+            <div class="project-details-grid">
+
+                <!-- Left Column: Visuals -->
+                <div class="project-images">
+                    <img src="ecommerce_dashboard (2).png" alt="Sales and Customer Segmentation Dashboard">
+                    <img src="ecommerce_dashboard.png" alt="Discounts and Product Performance Dashboard">
+                </div>
+
+                <!-- Right Column: Details & Insights -->
+                <div class="project-info">
+                    <h2 style="font-size: 2rem; margin-bottom: 1.5rem;">Key Business Recommendations</h2>
+
+                    <div
+                        style="margin-bottom: 2.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1.5rem;">
+                        <h4 style="color: var(--text-primary); margin-bottom: 0.5rem; font-size: 1.2rem;">Strategic
+                            Discounting</h4>
+                        <p style="color: var(--text-secondary); line-height: 1.7;">High discounts reduce profit and
+                            create loss orders. Discovered that offering discounts
+                            greater than 20% directly resulted in profit loss. Recommendation: Set a maximum discount
+                            threshold (&lt;20%).</p>
+                    </div>
+
+                    <div
+                        style="margin-bottom: 2.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1.5rem;">
+                        <h4 style="color: var(--text-primary); margin-bottom: 0.5rem; font-size: 1.2rem;">Product
+                            Bundling</h4>
+                        <p style="color: var(--text-secondary); line-height: 1.7;">With <strong>Technology</strong>
+                            making up 51% of sales, implement "Bundles" with
+                            <strong>Office Supplies</strong> to increase the average order value for Corporate and Home
+                            Office segments.
+                        </p>
+                    </div>
+
+                    <div
+                        style="margin-bottom: 2.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1.5rem;">
+                        <h4 style="color: var(--text-primary); margin-bottom: 0.5rem; font-size: 1.2rem;">Regional
+                            Marketing Focus</h4>
+                        <p style="color: var(--text-secondary); line-height: 1.7;">Certain regions outperform others.
+                            Focus marketing spend on the <strong>West (38%)</strong>
+                            and <strong>East (31%)</strong> to maximize existing momentum while investigating the low
+                            10% share in the Central region.</p>
+                    </div>
+
+                    <div
+                        style="margin-bottom: 2.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1.5rem;">
+                        <h4 style="color: var(--text-primary); margin-bottom: 0.5rem; font-size: 1.2rem;">Targeted
+                            Promotions</h4>
+                        <p style="color: var(--text-secondary); line-height: 1.7;">Apply promotions specifically on the
+                            top-performing sub-categories. Conversely, do not offer
+                            discounts on the highest-performing overall category, as they naturally sell well without
+                            margin reduction.</p>
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem;">
+                        <h4 style="color: var(--text-primary); margin-bottom: 0.5rem; font-size: 1.2rem;">
+                            Underperforming Product Strategy</h4>
+                        <p style="color: var(--text-secondary); line-height: 1.7;">Offer a targeted discount on the
+                            lowest-performing product (e.g., Cubify CubeX 3D Printer
+                            Double Head Print) to clear inventory rapidly.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Ahmed Anwr. Designed & Built with precision.</p>
+            <a href="#" class="back-to-top" aria-label="Back to top"
+                onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7" />
+                </svg>
+            </a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
